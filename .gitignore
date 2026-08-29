@@ -1,0 +1,31 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.egg-info/
+
+# Root virtual environment
+venv/
+
+# Environment variables (secrets)
+.env
+*.env
+!.env.example
+
+# OS/editor junk
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+
+# Database (if using local SQLite during early dev)
+backend/*.db
+backend/*.sqlite3
+
+# ML data and trained artifacts
+backend/ml/data/*.csv
+backend/ml/artifacts/*.joblib
+backend/ml/artifacts/*.json

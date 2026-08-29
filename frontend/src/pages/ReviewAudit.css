@@ -1,0 +1,202 @@
+.decision-panel,
+.outcome-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.action-button {
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-coffee);
+  cursor: pointer;
+}
+
+.action-button--recommended {
+  border-color: var(--color-seafoam);
+  color: var(--color-seafoam-deep);
+}
+
+.action-button--selected {
+  background: var(--color-orchid);
+  border-color: var(--color-orchid);
+  color: #fff;
+}
+
+.action-button--legit {
+  border-color: var(--color-seafoam);
+  color: var(--color-seafoam-deep);
+}
+
+.action-button--fraud {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.override-reason {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.override-reason label {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+.override-reason textarea {
+  font-family: var(--font-body);
+  font-size: 13px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  min-height: 60px;
+  resize: vertical;
+}
+
+.submit-button {
+  font-size: 13px;
+  padding: 9px 18px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--color-coffee);
+  color: #fff;
+  cursor: pointer;
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.decision-summary {
+  background: var(--color-surface-tint);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  font-size: 13.5px;
+  margin-bottom: 20px;
+}
+
+.override-tag {
+  color: var(--color-danger);
+  font-size: 12.5px;
+}
+
+.override-reason-text {
+  font-size: 12.5px;
+  color: var(--color-ink-muted);
+  margin: 4px 0 0 0;
+}
+
+.section-heading {
+  font-size: 16px;
+  margin: 28px 0 12px 0;
+}
+
+.audit-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 2px solid var(--color-border-strong);
+}
+
+.audit-timeline li {
+  padding: 0 0 16px 18px;
+  position: relative;
+}
+
+.audit-timeline li::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-orchid);
+}
+
+.audit-timeline__step {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--color-coffee);
+}
+
+.audit-timeline__detail {
+  display: block;
+  font-size: 12.5px;
+  color: var(--color-ink-muted);
+  margin-top: 2px;
+}
+
+.autopsy-panel {
+  background: var(--color-surface-tint);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-top: 12px;
+}
+
+.autopsy-regret {
+  font-size: 13.5px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.autopsy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.autopsy-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.autopsy-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-muted);
+}
+
+.memory-panel {
+  background: var(--color-info-bg);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-top: 20px;
+}
+
+.memory-note {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-coffee);
+  margin-bottom: 12px;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.memory-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

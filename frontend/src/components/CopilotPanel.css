@@ -1,0 +1,124 @@
+.copilot-toggle {
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-orchid);
+  color: var(--color-orchid-deep);
+  background: var(--color-surface);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.copilot-toggle:hover {
+  background: var(--color-orchid);
+  color: #fff;
+}
+
+.copilot-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 340px;
+  max-height: 480px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(42, 34, 36, 0.18);
+  z-index: 50;
+}
+
+.copilot-panel__header {
+  background: var(--color-coffee);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.copilot-panel__close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.copilot-panel__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 340px;
+}
+
+.copilot-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.copilot-suggestion {
+  text-align: left;
+  font-size: 12.5px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-tint);
+  cursor: pointer;
+}
+
+.copilot-message {
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  max-width: 90%;
+  white-space: pre-wrap;
+}
+
+.copilot-message--user {
+  align-self: flex-end;
+  background: var(--color-orchid);
+  color: #fff;
+}
+
+.copilot-message--assistant {
+  align-self: flex-start;
+  background: var(--color-surface-tint);
+  color: var(--color-ink);
+}
+
+.copilot-panel__input {
+  display: flex;
+  border-top: 1px solid var(--color-border);
+  padding: 8px;
+  gap: 6px;
+}
+
+.copilot-panel__input input {
+  flex: 1;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  font-size: 13px;
+  font-family: var(--font-body);
+}
+
+.copilot-panel__input button {
+  font-size: 12.5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-coffee);
+  color: #fff;
+  cursor: pointer;
+}

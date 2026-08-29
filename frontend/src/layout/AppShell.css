@@ -1,0 +1,74 @@
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+  background: var(--color-coffee);
+  color: var(--color-sugar);
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-sidebar .ledger-rule {
+  border-top: 1px solid rgba(238, 199, 160, 0.25);
+  border-bottom: 1px solid rgba(238, 199, 160, 0.08);
+}
+
+.app-sidebar__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.app-sidebar__wordmark {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+
+.app-sidebar__tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: rgba(238, 199, 160, 0.75);
+}
+
+.app-sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app-sidebar__link {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 9px 10px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s var(--ease-standard), color 0.15s var(--ease-standard);
+}
+
+.app-sidebar__link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+.app-sidebar__link--active {
+  background: var(--color-orchid);
+  color: #fff;
+}
+
+.app-main {
+  flex: 1;
+  padding: 36px 44px;
+  max-width: 1280px;
+}

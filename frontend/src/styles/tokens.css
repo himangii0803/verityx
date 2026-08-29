@@ -1,0 +1,54 @@
+@import '@fontsource/fraunces/400.css';
+@import '@fontsource/fraunces/500.css';
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/600-italic.css';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+:root {
+  /* --- Core palette (fixed) --- */
+  --color-coffee: #554345;
+  --color-coffee-deep: #3d2f31;
+  --color-orchid: #d463a1;
+  --color-orchid-deep: #b8478a;
+  --color-sugar: #eec7a0;
+  --color-seafoam: #7fbb19;
+  --color-seafoam-deep: #5f8f13;
+  --color-sky: #6caede;
+  --color-sky-deep: #4a8bc2;
+
+  /* --- Derived neutrals (ledger-paper feel) --- */
+  --color-paper: #faf6f2;
+  --color-surface: #ffffff;
+  --color-surface-tint: #f4ebe4;
+  --color-ink: #2a2224;
+  --color-ink-muted: #8a7a78;
+  --color-border: #e4d8d0;
+  --color-border-strong: #c9b8b0;
+
+  /* --- Semantic (derived from core palette, not arbitrary) --- */
+  --color-positive: var(--color-seafoam);
+  --color-positive-bg: #eef6e0;
+  --color-info: var(--color-sky);
+  --color-info-bg: #e8f2fb;
+  --color-caution: #b8813f; /* darkened sugar cookie, readable as text */
+  --color-caution-bg: #faefdf;
+  --color-danger: #a13d55; /* derived from coffee + orchid, stays in-family */
+  --color-danger-bg: #f7e9ed;
+
+  /* --- Typography --- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+
+  /* --- Layout --- */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --sidebar-width: 232px;
+
+  /* --- Motion --- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}

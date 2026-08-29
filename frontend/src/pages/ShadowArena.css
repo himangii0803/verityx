@@ -1,0 +1,60 @@
+.policy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.policy-card {
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+}
+
+.policy-card--champion {
+  background: var(--color-surface-tint);
+  border-left: 3px solid var(--color-coffee);
+}
+
+.policy-card--challenger {
+  background: var(--color-info-bg);
+  border-left: 3px solid var(--color-sky);
+}
+
+.policy-card__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-coffee);
+  margin-bottom: 10px;
+}
+
+.policy-card__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.policy-card__row:last-child {
+  border-bottom: none;
+}
+
+.harm-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin-bottom: 28px;
+}
+
+.harm-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

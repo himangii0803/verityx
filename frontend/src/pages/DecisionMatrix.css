@@ -1,0 +1,117 @@
+.matrix-context {
+  font-size: 13.5px;
+  color: var(--color-ink-muted);
+  margin-bottom: 20px;
+}
+
+.recommendation-banner {
+  background: var(--color-coffee);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  margin-bottom: 28px;
+}
+
+.recommendation-banner__label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-sugar);
+  margin-bottom: 6px;
+}
+
+.recommendation-banner__action {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.recommendation-banner__rationale {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 640px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.matrix-table th {
+  text-align: left;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-muted);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.matrix-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 13.5px;
+}
+
+.matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+.matrix-row--recommended {
+  background: var(--color-positive-bg);
+}
+
+.rank-star {
+  color: var(--color-orchid-deep);
+  margin-right: 6px;
+}
+
+.harm-bar-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 140px;
+}
+
+.harm-bar {
+  position: absolute;
+  left: 0;
+  top: -2px;
+  bottom: -2px;
+  background: var(--color-sugar);
+  border-radius: 2px;
+  z-index: 0;
+  opacity: 0.55;
+}
+
+.harm-bar-wrap span {
+  position: relative;
+  z-index: 1;
+  padding-left: 6px;
+}
+
+.matrix-footnote {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  font-style: italic;
+  max-width: 640px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.back-link {
+  font-size: 13px;
+  color: var(--color-orchid-deep);
+  text-decoration: none;
+}

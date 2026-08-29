@@ -1,0 +1,24 @@
+.risk-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.risk-badge--low {
+  background: var(--color-positive-bg);
+  color: var(--color-seafoam-deep);
+}
+
+.risk-badge--moderate {
+  background: var(--color-caution-bg);
+  color: var(--color-caution);
+}
+
+.risk-badge--high {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}

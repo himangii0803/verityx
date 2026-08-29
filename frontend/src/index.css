@@ -1,0 +1,56 @@
+@import './styles/tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--color-coffee);
+  margin: 0;
+}
+
+code, .mono, .data-value {
+  font-family: var(--font-mono);
+  font-feature-settings: 'tnum' 1; /* tabular numerals — amounts align */
+}
+
+a {
+  color: var(--color-orchid-deep);
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+/* Signature element: the ledger rule — a thin double hairline under section headers */
+.ledger-rule {
+  border: none;
+  border-top: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border);
+  height: 0;
+  margin: 4px 0 20px 0;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
