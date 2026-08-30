@@ -27,5 +27,3 @@ backend/*.sqlite3
 
 # ML data and trained artifacts
 backend/ml/data/*.csv
-backend/ml/artifacts/*.joblib
-backend/ml/artifacts/*.json

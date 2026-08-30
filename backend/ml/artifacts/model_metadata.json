@@ -1,0 +1,21 @@
+{
+  "trained_at": "2026-08-28T15:52:25.794038+00:00",
+  "dataset": "PaySim (synthetic, ealaxi/paysim1 on Kaggle)",
+  "transaction_types_included": [
+    "TRANSFER",
+    "CASH_OUT"
+  ],
+  "feature_columns": [
+    "amount",
+    "is_transfer",
+    "orig_balance_error",
+    "dest_balance_error",
+    "orig_balance_wiped",
+    "dest_balance_was_zero",
+    "amount_to_orig_balance_ratio",
+    "hour_of_day"
+  ],
+  "train_rows": 2653729,
+  "val_rows": 78701,
+  "model_type": "RandomForestClassifier"
+}
